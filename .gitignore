@@ -1,0 +1,89 @@
+# =============================================================================
+# MindMesh Root .gitignore
+# =============================================================================
+
+# ── Environment & Secrets ───────────────────────────────────────────────────
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+
+# ── Dependencies ────────────────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ── Python Virtual Environments & Bytecode ─────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Frontend & Build Outputs ───────────────────────────────────────────────
+dist/
+dist-ssr/
+build/
+out/
+.vite/
+*.local
+
+# ── Uploads & Runtime Temporary Directories ─────────────────────────────────
+# Preserve folder structure with .gitkeep but ignore uploaded user/test files
+**/uploads/**
+!**/uploads/**/
+!**/uploads/**/.gitkeep
+**/temp_uploads/**
+!**/temp_uploads/**/
+!**/temp_uploads/**/.gitkeep
+
+# ── Binaries & Executables ──────────────────────────────────────────────────
+*.exe
+*.dll
+*.so
+*.dylib
+bin/ffmpeg.exe
+bin/ffprobe.exe
+
+# ── Logs ────────────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ── OS Files ────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Editor & Agent Configs ──────────────────────────────────────────────────
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.claude/
+.agents/
+.aider*
